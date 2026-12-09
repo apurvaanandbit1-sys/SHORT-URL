@@ -112,7 +112,7 @@ SHORT-URL/
    Documented variables in `.env`:
    - `PORT` — Port number for the Express server (e.g., `8001`).
    - `MONGO_URI` — MongoDB connection string (e.g., `mongodb://localhost:27017/short-url`).
-   - `JWT_SECRET` — Secret key used to sign and verify JWT authentication tokens.
+   - `JWT_SECRET` — **(Required)** Secret key used to sign and verify JWT authentication tokens (the server refuses to start if unset).
 
 4. **Start the server:**
    ```bash
